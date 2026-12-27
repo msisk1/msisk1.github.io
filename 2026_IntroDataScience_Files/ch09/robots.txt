@@ -1,0 +1,6 @@
+# robots.txt for Graystone Parks and Recreation
+User-agent: *
+Allow: /programs/
+Disallow: /registrations/
+Disallow: /private/
+Crawl-delay: 10
