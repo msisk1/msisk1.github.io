@@ -1,4 +1,3 @@
-# robots.txt for Graystone Parks and Recreation
 User-agent: *
 Allow: /programs/
 Disallow: /registrations/
